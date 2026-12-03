@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio conceptual de diseño gráfico para una marca ficticia de bebida sin alcohol.">
+<title>Fresa Rosé | Portafolio de diseño</title>
+<style>
+:root{--pink:#f2d6df;--wine:#68283f;--gold:#b28d54;--ink:#402632;--cream:#fffaf9}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,serif}
+header{padding:22px 6%;display:flex;justify-content:space-between;align-items:center}.brand{letter-spacing:.15em;color:var(--wine);font-size:18px}nav a{margin-left:18px;color:var(--wine);text-decoration:none;font:13px Arial}
+.hero{text-align:center;padding:76px 20px;background:radial-gradient(circle,#fff7f8,#f1d1da 65%,#e7b8c6)}.kicker{font:11px Arial;letter-spacing:.25em;text-transform:uppercase;color:var(--wine)}
+h1{font-size:clamp(46px,8vw,82px);font-weight:400;color:var(--wine);margin:18px 0}.hero p,.desc{font:15px/1.7 Arial,sans-serif;color:#765762;max-width:680px;margin:0 auto}
+.rule{width:110px;height:1px;background:var(--gold);margin:24px auto}
+main{max-width:1000px;margin:auto;padding:52px 20px 70px}h2{font-size:34px;font-weight:400;color:var(--wine);margin:0 0 12px}.desc{margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}.card{background:white;border:1px solid #ead3da;border-radius:16px;overflow:hidden;box-shadow:0 9px 24px #4b1c2c0d}
+.visual{height:300px;display:grid;place-items:center;background:linear-gradient(145deg,#fae9ed,#e9bfca);padding:22px}
+.bottle{width:140px;height:215px;border:2px solid #d3aab6;border-radius:30px 30px 20px 20px;background:linear-gradient(90deg,#f4dce1,#fff9f7 55%,#e8c8d0);position:relative;box-shadow:inset 9px 0 13px #fff}
+.bottle:before{content:"";position:absolute;top:-42px;left:43px;width:50px;height:43px;border-radius:7px 7px 2px 2px;background:repeating-linear-gradient(0deg,#9c536a 0 5px,#c18a9b 5px 8px)}
+.label{position:absolute;top:65px;left:8px;right:8px;padding:15px 3px;text-align:center;background:#f5dce2;border:1px solid var(--gold);color:var(--wine)}
+.label small{font:8px Arial;letter-spacing:.16em}.label strong{display:block;font-size:24px;font-weight:400;font-style:italic;margin:8px 0}.label em{font:9px Arial}
+.sheet{width:220px;min-height:205px;padding:30px 15px;background:#f4d9e0;border:2px solid var(--gold);outline:1px solid white;outline-offset:-8px;text-align:center;color:var(--wine)}
+.sheet strong{display:block;font-size:28px;font-weight:400;font-style:italic;margin:14px 0}.swatches{display:flex;justify-content:center;gap:10px;margin:24px 0}.swatch{width:42px;height:42px;border-radius:50%;border:2px solid white;box-shadow:0 0 0 1px #d7bec6}
+.caption{padding:16px 18px}.caption h3{font-size:18px;font-weight:400;color:var(--wine);margin:0 0 7px}.caption p{font:13px/1.6 Arial;color:#765e66;margin:0}
+.note{margin-top:48px;padding:26px;border-radius:15px;background:#f8e9ed;border:1px solid #ead3da}.note p{font:14px/1.7 Arial;color:#765762}
+footer{text-align:center;padding:23px;background:#f2dce2;color:#765762;font:12px Arial}
+@media(max-width:600px){header{display:block;text-align:center}nav{margin-top:15px}nav a{margin:0 8px}.hero{padding:58px 18px}}
+</style></head>
+<body>
+<header><div class="brand">ESTUDIO CARMESÍ</div><nav><a href="#proyecto">Proyecto</a><a href="#estilo">Estilo visual</a></nav></header>
+<section class="hero"><div class="kicker">Portafolio conceptual · Diseño gráfico</div><h1>Fresa Rosé</h1><div class="rule"></div><p>Una propuesta ficticia de identidad visual para una bebida de frutilla sin alcohol, inspirada en tonos suaves, detalles botánicos y acentos dorados.</p></section>
+<main>
+<section id="proyecto"><h2>El proyecto</h2><p class="desc">Exploración de diseño de envase y etiquetas. Las imágenes de esta página son ilustraciones conceptuales creadas para mostrar composición, jerarquía tipográfica y paleta cromática.</p>
+<div class="grid">
+<article class="card"><div class="visual"><div class="bottle"><div class="label"><small>COLECCIÓN BOTÁNICA</small><strong>Fresa<br>Rosé</strong><em>BEBIDA SIN ALCOHOL</em></div></div></div><div class="caption"><h3>Propuesta de envase</h3><p>Silueta estilizada con etiqueta central y acabado rosado.</p></div></article>
+<article class="card"><div class="visual"><div class="sheet"><div class="kicker">Diseño de etiqueta</div><div class="rule"></div><strong>Fresa Rosé</strong><div class="rule"></div><small>FRUTAL · FLORAL · FRESCA</small></div></div><div class="caption"><h3>Composición frontal</h3><p>Nombre protagonista, simetría y detalles ornamentales.</p></div></article>
+<article class="card"><div class="visual"><div class="sheet"><div class="kicker">Identidad cromática</div><div class="swatches"><i class="swatch" style="background:#f2d6df"></i><i class="swatch" style="background:#e9bdca"></i><i class="swatch" style="background:#68283f"></i><i class="swatch" style="background:#b28d54"></i></div><div class="rule"></div><small>PALETA DE COLOR</small></div></div><div class="caption"><h3>Paleta cromática</h3><p>Rosa empolvado, rosa pétalo, vino y dorado.</p></div></article>
+</div></section>
+<section id="estilo" class="note"><h2>Dirección de arte</h2><p>La propuesta combina una tipografía serif elegante para el nombre, textos secundarios sencillos y una paleta cálida. Fresa Rosé es una marca y un producto ficticios creados exclusivamente como ejercicio de diseño gráfico; no representa un producto real ni está destinado a su comercialización.</p></section>
+</main><footer>ESTUDIO CARMESÍ · Portafolio conceptual de diseño gráfico</footer>
+</body></html>
